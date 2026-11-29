@@ -30,7 +30,6 @@ class NguyenDinhHuy:
         self.location  = "Ho Chi Minh City, Vietnam"
         self.interests = ["Computer Vision", "Machine Learning", "Optimization", "AI Agents"]
         self.learning  = ["Multimodal AI", "Deep Learning", "MLOps & Deployment"]
-        self.languages = ["Vietnamese", "English (B2)", "Japanese (N3)"]
         self.motto     = "Build reproducible AI systems that solve real-world problems."
 
     def say_hi(self):
